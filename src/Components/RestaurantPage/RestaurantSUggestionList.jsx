@@ -3,6 +3,7 @@ import RestaurantCard from './RestaurantCard'
 import LeftRightBtn from './LeftRightBtn'
 
 function RestaurantSUggestionList({ Data, size }) {
+  console.log(Data)
   return (
     <div className='w-full max-w-[1057px] flex flex-col gap-4 px-4 sm:px-0'>
 

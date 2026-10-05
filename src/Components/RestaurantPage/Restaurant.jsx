@@ -25,7 +25,7 @@ function Restaurant() {
         fetch(`https://www.swiggy.com/dapi/restaurants/list/v5?lat=${location.data.lat}&lng=${location.data.lon}&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING`)
           .then(res => res.json())
           .then((data) => {
-
+            
             const FoodData = {
               cards: data?.data?.cards?.[0]?.card?.card?.imageGridCards?.info || [],
               title: data?.data?.cards?.[0]?.card?.card?.header?.title || ""
@@ -49,6 +49,7 @@ function Restaurant() {
               foodsuggestionData: FoodData,
               restaurantsuggestionData: RestaurantData
             }
+            console.log(finalHomeData)
 
             dispatch(addHomeCacheData(finalHomeData))
           })

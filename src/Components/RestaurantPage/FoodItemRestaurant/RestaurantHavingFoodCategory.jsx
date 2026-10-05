@@ -35,6 +35,7 @@ function RestaurantHavingFoodCategory() {
             }
 
             setData(finalData)
+            console.log(finalData,foodId)
             dispatch(addfoodRestaurantById({ foodId, data: finalData }))
           })
       }
